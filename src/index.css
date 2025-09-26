@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  --pixel-font: 'Press Start 2P', 'Orbitron', monospace;
+}
+
+.pixel-text, .page-title, .auth-title, .section-title, .nav-title {
+  font-family: var(--pixel-font) !important;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #b799ff;
+  /* Matte, flat look: no text-shadow or glow */
+  text-shadow: none !important;
+  background: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', monospace;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed;
+}
+
+/* Global button styles */
+.btn {
+  font-family: 'Orbitron', monospace;
+  padding: 12px 24px;
+  border: 2px solid #8b5cf6;
+  background: transparent;
+  color: #8b5cf6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:hover {
+  background: #8b5cf6;
+  color: #ffffff;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Input styles */
+.input {
+  font-family: 'Orbitron', monospace;
+  padding: 12px 16px;
+  border: 2px solid #8b5cf6;
+  background: rgba(26, 26, 46, 0.8);
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #a855f7;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+}
+
+/* Card styles */
+.card {
+  background: rgba(26, 26, 46, 0.9);
+  border: 2px solid #8b5cf6;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.3);
+}
+
+/* Glow effects */
+.glow {
+  text-shadow: 0 0 10px #8b5cf6;
+}
+
+.glow-strong {
+  text-shadow: 0 0 20px #8b5cf6, 0 0 30px #8b5cf6;
+}
+
+/* Animation classes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .btn {
+    padding: 10px 20px;
+    font-size: 12px;
+  }
+  
+  .input {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+  
+  .card {
+    padding: 15px;
+  }
+} 
